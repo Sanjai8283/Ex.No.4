@@ -1,50 +1,179 @@
-# Ex.No.4-EXP 4 Generate the Prompt and evaluate that for following prompt patterns - Zero-shot Prompting.•	Few-shot Prompting - Chain of Thought -	Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting
-### DATE:                                                                            
-### REGISTER NUMBER : 
-### Aim: To write the prompt for the following prompt types and compare that with different AI tools and evaluate that using any one evaluation method (Ex. Rubrics). Zero-shot Prompting.•	Few-shot Prompting - Chain of Thought -	Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting 
-
-### Explanation - Any one use case from Unit 5 and write the prompt for that with the unit 2 Prompt types given above.
-
-Procedure:
-1.	Define the Scenario and Use Case:
-Scenario:
-The manufacturing industry is looking to reduce manual monitoring and increase efficiency through automation. The system will utilize IoT devices and embedded controllers to automate equipment, monitor performance, and enable predictive maintenance. The goal is to streamline the production process, minimize downtime, and enhance energy efficiency.
-Target Audience:
-Manufacturing companies, specifically in sectors like automotive, electronics, and food processing, where automation can significantly improve productivity.
-
-Main Objectives:
-
-•	Improve production efficiency by 30%.
-•	Minimize machinery downtime with predictive maintenance.
-•	Enable real-time monitoring and remote control of manufacturing systems.
-•	Reduce energy consumption by optimizing processes.
- 
-2.	Identify Prompt Patterns for Each Design Aspect:
-Idea Generation Prompts:
-
-Comparative Analysis Prompt
-Definition: Asking for a comparison between two or more concepts, often highlighting similarities and differences.
-•	"Compare and contrast deep learning and machine learning."
-•	"How do renewable and non-renewable energy sources differ?"
-
-Experiential Perspective Prompt:
-> 	“As a software engineer, what are the benefits of using cloud computing in your projects?”
->  “From a student’s perspective, describe the challenges of online learning.”
-
-Everyday Functioning Prompts:
-*	  “Describe the role of machine learning in everyday apps like YouTube or Netflix."
-*	 	“How is encryption used in daily life when sending WhatsApp messages?”
-
-Universal Prompt Structures:
-^ 	“Explain [concept] in simple terms with an example.”
-^  “Explain the process of [task] step by step.”
-
-Prompt Size Limitations:
-&  	“Translate this 5000-word essay into Tamil.”
-→ Manageable chunks: “Translate the first 1000 words into Tamil, then continue.”
-&  “Give me 50 examples of AI applications.”
-→ Adjust for size: “Give me 10 AI applications at a time.”
+# EXP 4: Generate the Prompt and Evaluate Different Prompt Patterns
 
 
+## Aim
 
-# Result: The various types of Prompts are executed successfully with generated the report.
+To generate prompts using different prompt patterns such as Zero-shot Prompting, Few-shot Prompting, Chain of Thought, Persona Pattern, Reverse Prompting, Graph Prompting, and Active Prompting for a manufacturing automation use case, compare the responses from different AI tools, and evaluate them using a rubric.
+
+
+# Explanation (Use Case)
+
+## Use Case: Smart Manufacturing Automation using IoT
+
+The manufacturing industry aims to reduce manual monitoring and improve operational efficiency through automation. IoT sensors and embedded controllers continuously monitor machinery, collect real-time data, and perform predictive maintenance to minimize equipment failures. The system also enables remote monitoring, energy optimization, and improved production quality.
+
+**Target Audience:**
+Manufacturing companies in the automotive, electronics, and food processing industries.
+
+### Main Objectives
+
+* Improve production efficiency by 30%.
+* Minimize machinery downtime through predictive maintenance.
+* Enable real-time monitoring and remote control.
+* Reduce energy consumption by optimizing manufacturing processes.
+
+
+# Procedure
+
+1. Define the manufacturing automation scenario and objectives.
+2. Identify the prompt patterns to be evaluated.
+3. Create prompts for each prompting technique.
+4. Execute the prompts using AI tools such as ChatGPT, Google Gemini, and Microsoft Copilot.
+5. Collect the generated responses.
+6. Compare the responses using evaluation criteria.
+7. Evaluate the responses using a rubric.
+8. Document the observations and results.
+
+---
+
+# Prompt Patterns
+
+## 1. Zero-Shot Prompt
+
+### Prompt
+
+```text
+Explain how Artificial Intelligence is used in healthcare monitoring. Include its benefits, major components, and real-world applications.
+```
+
+### Result
+
+Artificial Intelligence helps monitor patients by analyzing health data collected from wearable devices and medical sensors. It can monitor heart rate, blood pressure, oxygen levels, and body temperature. AI systems identify unusual health conditions and send alerts to doctors. This improves patient care, supports early disease detection, reduces manual work, and helps doctors make better decisions.
+---
+
+## 2. Few-Shot Prompt
+
+### Prompt
+
+```text
+Example 1:
+
+Input: How is AI used in education?
+
+Output: AI provides personalized learning, automatic grading, and virtual tutoring to students.
+
+Example 2:
+
+Input: How is AI used in banking?
+
+Output: AI detects fraudulent transactions, analyzes financial data, and improves customer support.
+
+Now answer:
+
+How is AI used in healthcare?
+```
+
+### Result
+
+AI is used in healthcare to analyze medical reports, identify diseases, monitor patients, and support doctors in treatment decisions. It improves diagnosis speed, reduces human errors, and provides better patient care.
+
+---
+
+## 3. Chain of Thought Prompt
+
+### Prompt
+
+```text
+Explain step-by-step how an AI-based patient monitoring system detects abnormal heart conditions and alerts doctors.
+```
+
+### Result
+
+1. Sensors collect the patient's heart rate data.
+2. The collected data is sent to the monitoring system.
+3. AI analyzes the heart rate continuously.
+4. The system compares the readings with normal ranges.
+5. If an abnormal condition is detected, an alert is generated.
+6. Doctors receive the alert and examine the patient.
+This system supports continuous monitoring and early medical attention.
+
+
+## 4. Persona Pattern
+
+### Prompt
+
+```text
+You are an experienced healthcare technology specialist. Explain to hospital administrators how AI-based monitoring improves patient safety and hospital efficiency.
+```
+
+### Result
+
+AI-based monitoring improves patient safety by continuously checking important health measurements. It identifies unusual changes and sends alerts to medical staff. Hospitals can monitor multiple patients efficiently, reduce manual monitoring work, and provide faster medical attention.
+
+
+## 5. Reverse Prompting
+
+### Prompt
+
+```text
+Here is the desired output:
+
+"AI-based healthcare monitoring improves patient safety, supports early disease detection, reduces manual work, and provides real-time health alerts."
+
+Generate a suitable prompt that would produce this response.
+```
+
+### Result
+
+**Generated Prompt**
+
+```text
+Explain how AI-based healthcare monitoring systems improve patient safety, support early disease detection, reduce manual work, and provide real-time health alerts. Include important benefits and applications.
+```
+
+
+## 6. Graph Prompting
+
+### Prompt
+
+```text
+Represent the architecture of an AI-based healthcare monitoring system as a flow diagram showing medical sensors, data collection, AI analysis, alert generation, and doctors.
+```
+
+### Result
+
+<img width="325" height="476" alt="image" src="https://github.com/user-attachments/assets/4b4e4686-8938-4f9b-a9c5-098eed620c50" />
+
+
+## 7. Active Prompting
+
+### Prompt
+
+```text
+Before answering, identify the information needed to develop an AI-based healthcare monitoring system. Then explain how it works and its benefits.
+```
+
+### Result
+
+**Clarification Requested**
+
+Important information:
+- Patient health measurements.
+- Type of medical sensors.
+- Internet connectivity.
+- Hospital monitoring requirements.
+
+**Final Response**
+
+An AI-based healthcare monitoring system collects patient health information using medical sensors. AI analyzes the collected data to identify unusual health conditions. If any abnormal reading is detected, the system sends an alert to doctors. This improves patient monitoring, supports early medical attention, and reduces manual work.
+
+# Comparative Evaluation of Prompt Patterns
+
+<img width="628" height="313" alt="image" src="https://github.com/user-attachments/assets/e23821db-4c95-4d80-b136-f055c0ea52b2" />
+
+
+
+# Result
+The seven prompt patterns were successfully implemented using the AI-based Healthcare Monitoring System. Each prompting technique generated different types of responses. The experiment demonstrates that prompt engineering improves the clarity, structure, and usefulness of AI-generated answers for real-world healthcare applications.
+
+ score, demonstrating the effectiveness of well-designed prompt engineering techniques for solving real-world manufacturing automation problems.

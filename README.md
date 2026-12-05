@@ -77,7 +77,7 @@ How is AI used in healthcare?
 
 AI is used in healthcare to analyze medical reports, identify diseases, monitor patients, and support doctors in treatment decisions. It improves diagnosis speed, reduces human errors, and provides better patient care.
 
-```
+
 
 ## 3. Chain of Thought Prompt
 
@@ -105,7 +105,7 @@ This system supports continuous monitoring and early medical attention.
 
 You are an experienced healthcare technology specialist. Explain to hospital administrators how AI-based monitoring improves patient safety and hospital efficiency.
 
-```
+
 ### Result
 
 AI-based monitoring improves patient safety by continuously checking important health measurements. It identifies unusual changes and sends alerts to medical staff. Hospitals can monitor multiple patients efficiently, reduce manual monitoring work, and provide faster medical attention.
@@ -121,7 +121,7 @@ Here is the desired output:
 "AI-based healthcare monitoring improves patient safety, supports early disease detection, reduces manual work, and provides real-time health alerts."
 
 Generate a suitable prompt that would produce this response.
-```
+
 
 ### Result
 
@@ -129,16 +129,16 @@ Generate a suitable prompt that would produce this response.
 
 
 Explain how AI-based healthcare monitoring systems improve patient safety, support early disease detection, reduce manual work, and provide real-time health alerts. Include important benefits and applications.
-```
+
 
 
 ## 6. Graph Prompting
 
 ### Prompt
 
-```text
+
 Represent the architecture of an AI-based healthcare monitoring system as a flow diagram showing medical sensors, data collection, AI analysis, alert generation, and doctors.
-```
+
 
 ### Result
 
@@ -151,7 +151,7 @@ Represent the architecture of an AI-based healthcare monitoring system as a flow
 
 
 Before answering, identify the information needed to develop an AI-based healthcare monitoring system. Then explain how it works and its benefits.
-```
+
 
 ### Result
 

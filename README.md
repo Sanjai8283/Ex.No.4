@@ -8,24 +8,25 @@ To generate prompts using different prompt patterns such as Zero-shot Prompting,
 
 # Explanation (Use Case)
 
-## Use Case: Smart Manufacturing Automation using IoT
+## Use Case: Smart Healthcare Monitoring using IoT
+The healthcare industry aims to improve patient care and reduce manual monitoring through smart healthcare automation. IoT sensors and connected medical devices continuously monitor patients' health conditions, collect real-time data, and send alerts to healthcare professionals when abnormal conditions are detected. The system also enables remote patient monitoring, early disease detection, efficient hospital management, and improved treatment quality.
 
-The manufacturing industry aims to reduce manual monitoring and improve operational efficiency through automation. IoT sensors and embedded controllers continuously monitor machinery, collect real-time data, and perform predictive maintenance to minimize equipment failures. The system also enables remote monitoring, energy optimization, and improved production quality.
 
 **Target Audience:**
-Manufacturing companies in the automotive, electronics, and food processing industries.
+Hospitals, healthcare centres, clinics, and medical institutions.
 
 ### Main Objectives
 
-* Improve production efficiency by 30%.
-* Minimize machinery downtime through predictive maintenance.
-* Enable real-time monitoring and remote control.
-* Reduce energy consumption by optimizing manufacturing processes.
+Improve patient monitoring and healthcare efficiency.
+Detect abnormal health conditions at an early stage.
+Enable real-time monitoring and remote patient care.
+Reduce manual monitoring work for healthcare professionals.
+Improve patient safety and treatment quality.
 
 
 # Procedure
 
-1. Define the manufacturing automation scenario and objectives.
+1. Define the smart healthcare monitoring scenario and objectives.
 2. Identify the prompt patterns to be evaluated.
 3. Create prompts for each prompting technique.
 4. Execute the prompts using AI tools such as ChatGPT, Google Gemini, and Microsoft Copilot.

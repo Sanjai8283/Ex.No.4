@@ -42,9 +42,9 @@ Manufacturing companies in the automotive, electronics, and food processing indu
 
 ### Prompt
 
-```text
+
 Explain how Artificial Intelligence is used in healthcare monitoring. Include its benefits, major components, and real-world applications.
-```
+
 
 ### Result
 

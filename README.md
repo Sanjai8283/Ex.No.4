@@ -49,7 +49,7 @@ Explain how Artificial Intelligence is used in healthcare monitoring. Include it
 ### Result
 
 Artificial Intelligence helps monitor patients by analyzing health data collected from wearable devices and medical sensors. It can monitor heart rate, blood pressure, oxygen levels, and body temperature. AI systems identify unusual health conditions and send alerts to doctors. This improves patient care, supports early disease detection, reduces manual work, and helps doctors make better decisions.
----
+
 
 ## 2. Few-Shot Prompt
 

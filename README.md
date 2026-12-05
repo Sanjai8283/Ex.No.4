@@ -55,7 +55,7 @@ Artificial Intelligence helps monitor patients by analyzing health data collecte
 
 ### Prompt
 
-```text
+
 Example 1:
 
 Input: How is AI used in education?
@@ -71,21 +71,21 @@ Output: AI detects fraudulent transactions, analyzes financial data, and improve
 Now answer:
 
 How is AI used in healthcare?
-```
+
 
 ### Result
 
 AI is used in healthcare to analyze medical reports, identify diseases, monitor patients, and support doctors in treatment decisions. It improves diagnosis speed, reduces human errors, and provides better patient care.
 
----
+```
 
 ## 3. Chain of Thought Prompt
 
 ### Prompt
 
-```text
+
 Explain step-by-step how an AI-based patient monitoring system detects abnormal heart conditions and alerts doctors.
-```
+
 
 ### Result
 
@@ -102,10 +102,10 @@ This system supports continuous monitoring and early medical attention.
 
 ### Prompt
 
-```text
-You are an experienced healthcare technology specialist. Explain to hospital administrators how AI-based monitoring improves patient safety and hospital efficiency.
-```
 
+You are an experienced healthcare technology specialist. Explain to hospital administrators how AI-based monitoring improves patient safety and hospital efficiency.
+
+```
 ### Result
 
 AI-based monitoring improves patient safety by continuously checking important health measurements. It identifies unusual changes and sends alerts to medical staff. Hospitals can monitor multiple patients efficiently, reduce manual monitoring work, and provide faster medical attention.
@@ -115,7 +115,7 @@ AI-based monitoring improves patient safety by continuously checking important h
 
 ### Prompt
 
-```text
+
 Here is the desired output:
 
 "AI-based healthcare monitoring improves patient safety, supports early disease detection, reduces manual work, and provides real-time health alerts."
@@ -127,7 +127,7 @@ Generate a suitable prompt that would produce this response.
 
 **Generated Prompt**
 
-```text
+
 Explain how AI-based healthcare monitoring systems improve patient safety, support early disease detection, reduce manual work, and provide real-time health alerts. Include important benefits and applications.
 ```
 
@@ -149,7 +149,7 @@ Represent the architecture of an AI-based healthcare monitoring system as a flow
 
 ### Prompt
 
-```text
+
 Before answering, identify the information needed to develop an AI-based healthcare monitoring system. Then explain how it works and its benefits.
 ```
 
